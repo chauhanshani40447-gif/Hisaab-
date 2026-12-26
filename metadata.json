@@ -1,0 +1,6 @@
+{
+  "name": "HisabBook",
+  "description": "Personal and family expense tracker with Indian Rupee (₹) formatting, category budgets, daily/monthly/quarterly/yearly/custom reports, exports, and secure cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

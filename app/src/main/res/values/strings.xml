@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HisabBook</string>
+    <string name="tagline">Smart Personal &amp; Family Expense Tracker</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_daily">Daily</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_more">More</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="save_expense">Save Expense</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="local_security_badge">On-device encrypted passwords &amp; private user records</string>
+</resources>
